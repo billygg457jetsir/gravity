@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.gravity.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": ["BipedModelMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

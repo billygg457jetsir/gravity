@@ -1,0 +1,42 @@
+{
+  "eat": {
+    "sounds": [
+      "gravity:eat"
+    ]
+  },
+  "crush": {
+    "sounds": [
+      "gravity:crush"
+    ]
+  },
+  "push": {
+    "sounds": [
+      "gravity:push"
+    ]
+  },
+  "blackhole": {
+    "sounds": [
+      "gravity:blackhole"
+    ]
+  },
+  "meteor": {
+    "sounds": [
+      "gravity:meteor"
+    ]
+  },
+  "impact": {
+    "sounds": [
+      "gravity:impact"
+    ]
+  },
+  "dash": {
+    "sounds": [
+      "gravity:dash"
+    ]
+  },
+  "hit": {
+    "sounds": [
+      "gravity:hit"
+    ]
+  }
+}

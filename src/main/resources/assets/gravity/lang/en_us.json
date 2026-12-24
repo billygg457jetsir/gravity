@@ -1,0 +1,21 @@
+{
+  "item.gravity.gravity_fruit": "Gravity Fruit",
+  "item.gravity.gravity_fruit.tooltip": "Eat to command gravity",
+  "entity.gravity.meteor": "Meteor",
+  "category.gravity": "Gravity Devil Fruit",
+  "skill.gravity.crush": "Crush",
+  "key.gravity.skill1": "Crush",
+  "skill.gravity.repel": "Repel",
+  "key.gravity.skill2": "Repel",
+  "skill.gravity.blackhole": "Black Hole",
+  "key.gravity.skill3": "Black Hole",
+  "skill.gravity.meteor": "Meteor",
+  "key.gravity.skill4": "Meteor",
+  "skill.gravity.shift": "Shift",
+  "key.gravity.skill5": "Shift",
+  "msg.gravity.obtained": "You obtained the power of Gravity!",
+  "msg.gravity.already": "You already have the Gravity power.",
+  "msg.gravity.no_energy": "Not enough energy!",
+  "msg.gravity.reset": "Gravity power removed.",
+  "msg.gravity.reload": "Config reloaded."
+}

@@ -1,0 +1,21 @@
+{
+  "item.gravity.gravity_fruit": "Trái Trọng Lực",
+  "item.gravity.gravity_fruit.tooltip": "Ăn để điều khiển trọng lực",
+  "entity.gravity.meteor": "Thiên Thạch",
+  "category.gravity": "Gravity Devil Fruit",
+  "skill.gravity.crush": "Trọng Áp",
+  "key.gravity.skill1": "Trọng Áp",
+  "skill.gravity.repel": "Lực Đẩy",
+  "key.gravity.skill2": "Lực Đẩy",
+  "skill.gravity.blackhole": "Hố Đen",
+  "key.gravity.skill3": "Hố Đen",
+  "skill.gravity.meteor": "Thiên Thạch",
+  "key.gravity.skill4": "Thiên Thạch",
+  "skill.gravity.shift": "Chuyển Lực",
+  "key.gravity.skill5": "Chuyển Lực",
+  "msg.gravity.obtained": "Bạn đã nhận được sức mạnh Gravity!",
+  "msg.gravity.already": "Bạn đã có sức mạnh Gravity.",
+  "msg.gravity.no_energy": "Không đủ năng lượng!",
+  "msg.gravity.reset": "Đã xóa năng lực Gravity.",
+  "msg.gravity.reload": "Đã tải lại cấu hình."
+}

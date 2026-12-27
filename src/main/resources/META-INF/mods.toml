@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="gravityfruit"
+version="${mod_version}"
+displayName="Gravity Fruit"
+description='''
+Fan-made gravity powers: singularities, orbital chains, prisons and falling moons.
+'''
+
+[[dependencies.gravityfruit]]
+modId="forge"
+mandatory=true
+versionRange="[47.3.0,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.gravityfruit]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.20.2)"
+ordering="NONE"
+side="BOTH"

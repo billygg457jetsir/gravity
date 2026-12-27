@@ -1,0 +1,38 @@
+{
+  "boom": {
+    "subtitle": "subtitles.gravityfruit.boom",
+    "sounds": [
+      {
+        "name": "minecraft:entity.warden.sonic_boom",
+        "type": "event"
+      }
+    ]
+  },
+  "hum": {
+    "subtitle": "subtitles.gravityfruit.hum",
+    "sounds": [
+      {
+        "name": "minecraft:block.beacon.ambient",
+        "type": "event"
+      }
+    ]
+  },
+  "launch": {
+    "subtitle": "subtitles.gravityfruit.launch",
+    "sounds": [
+      {
+        "name": "minecraft:entity.ender_dragon.shoot",
+        "type": "event"
+      }
+    ]
+  },
+  "impact": {
+    "subtitle": "subtitles.gravityfruit.impact",
+    "sounds": [
+      {
+        "name": "minecraft:entity.generic.explode",
+        "type": "event"
+      }
+    ]
+  }
+}

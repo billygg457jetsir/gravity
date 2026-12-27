@@ -1,0 +1,47 @@
+name: Build
+
+on:
+  push:
+    branches: [main, master]
+    tags: ['v*']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - uses: gradle/actions/setup-gradle@v5
+
+      - name: Make wrapper executable
+        run: chmod +x gradlew
+
+      - name: Build
+        run: ./gradlew build --no-daemon --stacktrace
+
+      - uses: actions/upload-artifact@v6
+        with:
+          name: gravityfruit-forge-1.20.1
+          path: |
+            build/libs/gravityfruit-*.jar
+            !build/libs/*-sources.jar
+            !build/libs/*-slim.jar
+          if-no-files-found: error
+
+      - name: Attach jar to GitHub Release
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v3
+        with:
+          files: build/libs/gravityfruit-*[0-9].jar
+          fail_on_unmatched_files: true
